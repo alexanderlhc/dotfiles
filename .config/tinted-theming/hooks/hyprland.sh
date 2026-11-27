@@ -9,7 +9,7 @@ BLUE=$(hex 0D)
 GREEN=$(hex 0B)
 UI=$(hex 03)
 FG=$(hex 05)
-BG=$(hex 00)
+BG=$(hex 01)  # wallpaper: one step off terminal bg (base00)
 OUT="$HOME/.config/hypr/themes/current.lua"
 
 cat > "$OUT" << HYPR

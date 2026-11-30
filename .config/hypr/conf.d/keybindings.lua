@@ -100,7 +100,8 @@ hl.bind(mainMod .. " + V",      hl.dsp.window.float({ action = "toggle" }),  { d
 hl.bind(mainMod .. " + SHIFT + V", hl.dsp.window.pin({ action = "toggle" }), { description = "Pin floating window (sticky on all workspaces)" })
 hl.bind(mainMod .. " + R",      hl.dsp.exec_cmd(programs.menu),              { description = "Open app launcher" })
 hl.bind(mainMod .. " + P",      hl.dsp.exec_cmd(programs.rbwMenu),           { description = "Open password menu" })
-hl.bind(mainMod .. " + F",      hl.dsp.window.fullscreen(),                  { description = "Toggle fullscreen" })
+-- layout_aware = false: default FS handler; the scrolling one jumps the tape (hyprwm/Hyprland#16318)
+hl.bind(mainMod .. " + F",      hl.dsp.window.fullscreen({ layout_aware = false }), { description = "Toggle fullscreen" })
 
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("~/.local/bin/rice open net"),   { description = "Network" })
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("~/.local/bin/rice open bt"),    { description = "Bluetooth" })

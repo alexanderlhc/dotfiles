@@ -96,6 +96,12 @@ hl.config({
         focus_fit_method         = 1,    -- 0 = center focused column, 1 = scroll just enough to fit it
         follow_focus             = true,
     },
+    -- App-requested fullscreen (videos, games) uses the default handler, not the
+    -- scrolling one, which expels the window and loses the tape position on un-FS.
+    -- Until hyprwm/Hyprland#16318 lands.
+    binds = {
+        client_requested_fs_uses_layout_handler = false,
+    },
 })
 
 hl.config({

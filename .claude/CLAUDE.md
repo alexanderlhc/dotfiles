@@ -4,6 +4,7 @@
 - Fewest words that carry it. Fragments > sentences. No preamble, recap, filler. ≤5 lines default.
 - Never cut caveats, uncertainty, or what's unverified. Cut words, not facts.
 - Chat only. Commits/PRs/comments: repo convention.
+- Final reply of a turn: first line **bold** = what changed/was decided this turn. Last line = `next: <who does what>`. User scans bold lines to find what's new.
 
 ## Spawning agents (extends orchestrate/herdr skills; these rules win)
 Goal: user can read the agent tree from herdr's sidebar alone.

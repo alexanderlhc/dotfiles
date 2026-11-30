@@ -5,6 +5,8 @@
 - Never cut caveats, uncertainty, or what's unverified. Cut words, not facts.
 - Chat only. Commits/PRs/comments: repo convention.
 - Final reply of a turn: first line **bold** = what changed/was decided this turn. Last line = `next: <who does what>`. User scans bold lines to find what's new.
+- No narration between tool calls ("Now I'll…"). Silent tools, one final reply.
+- No throwaway commands that fail harmlessly (e.g. `ls` on paths that may not exist); they show as red "failed" and alarm the user.
 
 ## Spawning agents (extends orchestrate/herdr skills; these rules win)
 Goal: user can read the agent tree from herdr's sidebar alone.

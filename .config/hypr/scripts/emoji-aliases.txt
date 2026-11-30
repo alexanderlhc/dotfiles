@@ -2,3 +2,6 @@
 # Re-run emoji-fetch.sh after editing.
 🪦 tombstone grave rip
 💎 diamond jewel
+❌ no wrong
+🥂 cheers
+📈 stonks
